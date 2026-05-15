@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "82178139093",
+    "project_id": "santheconnect-2a5d4",
+    "storage_bucket": "santheconnect-2a5d4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82178139093:android:0837b71c0860ea292d535c",
+        "android_client_info": {
+          "package_name": "com.santheconnect.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNJChz421872_pF7exLoar4eq0dZYWDTE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
